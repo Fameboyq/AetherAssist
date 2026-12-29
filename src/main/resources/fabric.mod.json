@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "aetherassist",
+  "version": "${version}",
+  "name": "AetherAssist",
+  "description": "In-game AI ChatGPT-style assistant for Minecraft 26.3 — aware of your held item, biome, coordinates & dimension. Works on any server with Groq, Gemini, OpenAI, OpenRouter, Ollama, or instant offline mode.",
+  "authors": [
+    "Fameboyq"
+  ],
+  "contact": {
+    "homepage": "https://github.com/Fameboyq/AetherAssist",
+    "sources": "https://github.com/Fameboyq/AetherAssist",
+    "issues": "https://github.com/Fameboyq/AetherAssist/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/aetherassist/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.fameboyq.aetherassist.client.AetherAssistClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
